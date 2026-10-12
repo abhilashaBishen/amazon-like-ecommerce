@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: backend
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/amazon_clone
+    username: apple
+    password:
+
+  jpa:
+    hibernate:
+      ddl-auto: update
